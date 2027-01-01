@@ -3,7 +3,7 @@
 #include <errno.h>
 int main(int argc, char **argv) {
         if (argc < 2) {
-                printf("%s: usage: %s path", argv[0], argv[0]);
+                printf("%s: usage: %s path\n", argv[0], argv[0]);
                 return 1;
         }
         int nrm = remove(argv[1]);
